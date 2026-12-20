@@ -1,0 +1,46 @@
+{
+    "multipart": [
+        {
+            "apply": [
+                {
+                    "model": "minecraft:block_variant/potable/potted/golden_dandelion",
+                    "y": 0
+                },
+                {
+                    "model": "minecraft:block_variant/potable/potted/golden_dandelion",
+                    "y": 90
+                },
+                {
+                    "model": "minecraft:block_variant/potable/potted/golden_dandelion",
+                    "y": 180
+                },
+                {
+                    "model": "minecraft:block_variant/potable/potted/golden_dandelion",
+                    "y": 270
+                }
+            ]
+        },
+        {
+            "apply": [
+                {
+                    "model": "minecraft:block/flower_pot"
+                },
+                {
+                    "model": "minecraft:block_variant/potable/pot/pot_0"
+                },
+                {
+                    "model": "minecraft:block_variant/potable/pot/pot_1"
+                },
+                {
+                    "model": "minecraft:block_variant/potable/pot/pot_2"
+                },
+                {
+                    "model": "minecraft:block_variant/potable/pot/pot_3"
+                },
+                {
+                    "model": "minecraft:block_variant/potable/pot/pot_4"
+                }
+            ]
+        }
+    ]
+}
