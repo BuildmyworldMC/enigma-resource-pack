@@ -1,7 +1,7 @@
 {
     "textures": {
-        "4": "minecraft:entity/silverfish",
-        "top": "minecraft:block/variants/stone/cobblestone/cobblestone_top",
+        "4": "minecraft:entity/silverfish/silverfish",
+        "top": "minecraft:textures_variant/bricks/cobblestone_top",
         "side": "minecraft:block/cobblestone",
         "particle": "#4"
     },

@@ -1,7 +1,7 @@
 {
     "parent": "minecraft:item_variant/spawn_egg/display_spawn_egg",
     "textures": {
-        "0": "minecraft:entity/cow/red_mooshroom",
+        "0": "minecraft:entity/cow/mooshroom_red",
         "particle": "#0"
     },
     "elements": [

@@ -1,5 +1,10 @@
 # Changelog
 
+26.1 v1.0
+-------
+- Support de la 26.1 et autres changements
+
+
 1.21.11 v1.2
 -------
 - Ajout de transition douce sur le block de mousse pale (pale_moss_block)

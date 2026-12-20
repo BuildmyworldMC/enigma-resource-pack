@@ -1,9 +1,9 @@
 {
     "parent": "minecraft:item_variant/spawn_egg/display_middle_big",
     "textures": {
-        "layer1": "entity/spider_eyes",
         "particle": "#layer0",
-        "layer0": "entity/spider/spider"
+        "layer0": "entity/spider/spider",
+        "layer1": "entity/spider/spider_eyes"
     },
     "elements": [
         {
