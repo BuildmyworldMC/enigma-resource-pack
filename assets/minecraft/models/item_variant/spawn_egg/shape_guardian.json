@@ -2,7 +2,7 @@
     "parent": "minecraft:item_variant/spawn_egg/display_spawn_egg",
     "textures": {
         "particle": "#layer0",
-        "layer0": "entity/guardian"
+        "layer0": "entity/guardian/guardian"
     },
     "elements": [
         {

@@ -1,9 +1,9 @@
 {
     "parent": "minecraft:item_variant/spawn_egg/display_spawn_egg",
     "textures": {
-        "layer1": "entity/sheep/sheep_wool",
         "particle": "#layer0",
-        "layer0": "entity/sheep/sheep"
+        "layer0": "entity/sheep/sheep",
+        "layer1": "entity/sheep/sheep_wool"
     },
     "elements": [
         {

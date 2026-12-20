@@ -20,7 +20,7 @@
                 ],
                 "fallback": {
                     "type": "minecraft:model",
-                    "model": "minecraft:item_variant/nothing"
+                    "model": "minecraft:item/nothing"
                 }
             }
         ]

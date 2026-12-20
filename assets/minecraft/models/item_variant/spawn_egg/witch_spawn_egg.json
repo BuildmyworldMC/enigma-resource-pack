@@ -1,8 +1,8 @@
 {
     "parent": "minecraft:item_variant/spawn_egg/display_middle_big",
     "textures": {
-        "particle": "entity/witch",
-        "layer0": "entity/witch"
+        "particle": "entity/witch/witch",
+        "layer0": "entity/witch/witch"
     },
     "elements": [
         {
