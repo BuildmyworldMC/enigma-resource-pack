@@ -1,8 +1,12 @@
 {
-	"credit": "Made with Blockbench",
-	"parent": "minecraft:block_variant/stairs/template_stairs_inventory",
-	"textures": {
-		"3": "minecraft:textures_variant/stairs/exposed_cut_copper_stair",
-		"particle": "minecraft:textures_variant/stairs/exposed_cut_copper_stair"
-	}
+    "parent": "minecraft:block_variant/stairs/template_stairs_inventory",
+    "textures": {
+		"right": "minecraft:textures_variant/stairs/exposed_cut_copper_stair_right",
+		"left": "minecraft:textures_variant/stairs/exposed_cut_copper_stair_left",
+		"straight": "minecraft:textures_variant/stairs/exposed_cut_copper_stair_top_straight",
+		"front": "minecraft:textures_variant/stairs/exposed_cut_copper_stair_front",
+		"back": "minecraft:block/exposed_cut_copper",
+		"side": "minecraft:block/exposed_cut_copper",
+        "particle": "#front"
+    }
 }

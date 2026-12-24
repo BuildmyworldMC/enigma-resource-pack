@@ -1,0 +1,9 @@
+{
+    "parent": "minecraft:block_variant/stairs/template_outer_stairs",
+    "textures": {
+		"left": "minecraft:textures_variant/stairs/cinnabar_bricks_stair_left",
+		"right": "minecraft:textures_variant/stairs/cinnabar_bricks_stair_right",
+		"front": "minecraft:textures_variant/stairs/cinnabar_bricks_stair_front",
+		"top_outer": "minecraft:textures_variant/stairs/cinnabar_bricks_stair_top_outer"
+    }
+}

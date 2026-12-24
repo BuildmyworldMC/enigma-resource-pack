@@ -1,0 +1,21 @@
+{
+    "variants": {
+        "": [
+            {
+                "model": "minecraft:block/polished_sulfur"
+            },
+            {
+                "model": "minecraft:block_variant/polished/polished_sulfur_2"
+            },
+            {
+                "model": "minecraft:block_variant/polished/polished_sulfur_3"
+            },
+            {
+                "model": "minecraft:block_variant/polished/polished_sulfur_4"
+            },
+            {
+                "model": "minecraft:block_variant/polished/polished_sulfur_5"
+            }
+        ]
+    }
+}

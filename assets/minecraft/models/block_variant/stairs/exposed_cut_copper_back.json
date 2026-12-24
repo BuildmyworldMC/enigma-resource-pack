@@ -1,8 +1,7 @@
 {
-	"credit": "Made with Blockbench",
-	"parent": "minecraft:block_variant/stairs/template_back_1",
-	"textures": {
-		"back": "minecraft:block/exposed_cut_copper",
-		"particle": "#back"
-	}
+    "parent": "minecraft:block_variant/stairs/template_back_1",
+    "textures": {
+        "back": "minecraft:block/exposed_cut_copper",
+        "particle": "#back"
+    }
 }

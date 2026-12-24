@@ -1,0 +1,9 @@
+{
+    "parent": "minecraft:block_variant/walls/template_inventory",
+    "textures": {
+        "front": "minecraft:block/sulfur_bricks",
+        "top": "minecraft:textures_variant/bricks/sulfur_bricks_top_1",
+        "innertop": "minecraft:textures_variant/bricks/sulfur_bricks_top_1",
+        "other": "#front"
+    }
+}

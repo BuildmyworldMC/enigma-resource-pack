@@ -1,8 +1,7 @@
 {
-	"credit": "Made with Blockbench",
-	"parent": "minecraft:block_variant/stairs/template_side",
-	"textures": {
-		"back": "minecraft:block/prismarine_bricks",
-		"particle": "#back"
-	}
+    "parent": "minecraft:block_variant/stairs/template_side",
+    "textures": {
+        "side": "minecraft:block/prismarine_bricks",
+        "particle": "#side"
+    }
 }

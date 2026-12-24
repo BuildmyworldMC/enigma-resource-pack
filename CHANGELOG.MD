@@ -1,5 +1,10 @@
 # Changelog
 
+26.2 v1.0
+-------
+- Support de la 26.2 et autres changements
+
+
 26.1 v1.0
 -------
 - Support de la 26.1 et autres changements

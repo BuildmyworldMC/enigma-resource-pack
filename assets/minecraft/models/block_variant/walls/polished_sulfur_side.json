@@ -1,0 +1,10 @@
+{
+    "parent": "minecraft:block_variant/walls/template_side",
+    "textures": {
+        "particle": "#front",
+        "front": "minecraft:block/polished_sulfur",
+        "top": "minecraft:textures_variant/walls/polished_sulfur_top",
+        "innertop": "minecraft:textures_variant/walls/polished_sulfur_inner_top",
+        "other": "minecraft:textures_variant/walls/polished_sulfur_other"
+    }
+}
