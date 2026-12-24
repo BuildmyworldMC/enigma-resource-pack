@@ -1,0 +1,7 @@
+{
+    "parent": "minecraft:block_variant/stairs/template_side",
+    "textures": {
+        "side": "minecraft:block/cinnabar_bricks",
+        "particle": "#side"
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "parent": "minecraft:block_variant/stairs/template_stairs_inventory",
+    "textures": {
+		"right": "minecraft:textures_variant/stairs/cinnabar_bricks_stair_right",
+		"left": "minecraft:textures_variant/stairs/cinnabar_bricks_stair_left",
+		"straight": "minecraft:textures_variant/stairs/cinnabar_bricks_stair_top_straight",
+		"front": "minecraft:textures_variant/stairs/cinnabar_bricks_stair_front",
+		"back": "minecraft:textures_variant/bricks/cinnabar_bricks_top_1",
+		"side": "minecraft:block/cinnabar_bricks",
+        "particle": "#front"
+    }
+}

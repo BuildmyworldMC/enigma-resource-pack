@@ -1,0 +1,21 @@
+{
+    "variants": {
+        "": [
+            {
+                "model": "minecraft:block/polished_cinnabar"
+            },
+            {
+                "model": "minecraft:block_variant/polished/polished_cinnabar_2"
+            },
+            {
+                "model": "minecraft:block_variant/polished/polished_cinnabar_3"
+            },
+            {
+                "model": "minecraft:block_variant/polished/polished_cinnabar_4"
+            },
+            {
+                "model": "minecraft:block_variant/polished/polished_cinnabar_5"
+            }
+        ]
+    }
+}
