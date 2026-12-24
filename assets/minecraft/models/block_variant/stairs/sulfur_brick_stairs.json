@@ -1,0 +1,9 @@
+{
+    "parent": "minecraft:block_variant/stairs/template_stairs",
+    "textures": {
+		"front": "minecraft:textures_variant/stairs/sulfur_bricks_stair_front",
+		"straight": "minecraft:textures_variant/stairs/sulfur_bricks_stair_top_straight",
+		"left": "minecraft:textures_variant/stairs/sulfur_bricks_stair_left",
+		"right": "minecraft:textures_variant/stairs/sulfur_bricks_stair_right"
+    }
+}
