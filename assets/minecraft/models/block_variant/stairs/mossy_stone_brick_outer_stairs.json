@@ -1,8 +1,9 @@
 {
-	"credit": "Made with Blockbench",
-	"parent": "minecraft:block_variant/stairs/template_outer_stairs",
-	"textures": {
-		"particle": "minecraft:textures_variant/stairs/mossy_stone_bricks_stair",
-		"bottom": "minecraft:textures_variant/stairs/mossy_stone_bricks_stair"
-	}
+    "parent": "minecraft:block_variant/stairs/template_outer_stairs",
+    "textures": {
+		"left": "minecraft:textures_variant/stairs/mossy_stone_bricks_stair_left",
+		"right": "minecraft:textures_variant/stairs/mossy_stone_bricks_stair_right",
+		"front": "minecraft:textures_variant/stairs/mossy_stone_bricks_stair_front",
+		"top_outer": "minecraft:textures_variant/stairs/mossy_stone_bricks_stair_top_outer"
+    }
 }

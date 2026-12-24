@@ -1,8 +1,7 @@
 {
-	"credit": "Made with Blockbench",
-	"parent": "minecraft:block_variant/stairs/template_back_2",
-	"textures": {
-		"back": "minecraft:textures_variant/bricks/deepslate_tiles_top_2",
-		"particle": "#back"
-	}
+    "parent": "minecraft:block_variant/stairs/template_back_2",
+    "textures": {
+        "back": "minecraft:textures_variant/bricks/deepslate_tiles_top_2",
+        "particle": "#back"
+    }
 }
