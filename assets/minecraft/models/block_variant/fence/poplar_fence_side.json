@@ -1,0 +1,7 @@
+{
+    "parent": "minecraft:block/fence/custom_fence_side",
+    "textures": {
+        "particle": "#texture",
+        "texture": "minecraft:textures_variant/fence/poplar_fence"
+    }
+}
