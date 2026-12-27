@@ -1,5 +1,10 @@
 # Changelog
 
+26.3 v1.0
+-------
+- Mise a jour du parametre format pour supporter la 26.3
+
+
 26.2 v1.0
 -------
 - Support de la 26.2 et autres changements
