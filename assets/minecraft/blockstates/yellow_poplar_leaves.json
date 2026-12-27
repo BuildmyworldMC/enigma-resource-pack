@@ -1,0 +1,15 @@
+{
+    "variants": {
+        "": [
+            {
+                "model": "minecraft:block_variant/leaves/poplar/yellow_poplar_leaves_1"
+            },
+            {
+                "model": "minecraft:block_variant/leaves/poplar/yellow_poplar_leaves_2"
+            },
+            {
+                "model": "minecraft:block_variant/leaves/poplar/yellow_poplar_leaves_3"
+            }
+        ]
+    }
+}

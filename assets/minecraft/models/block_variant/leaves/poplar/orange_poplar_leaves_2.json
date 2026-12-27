@@ -1,0 +1,7 @@
+{
+    "parent": "minecraft:block_variant/leaves/template_dappled_leaves_2",
+    "textures": {
+        "particle": "minecraft:textures_variant/leaves/orange_poplar_leaves_2",
+	"inner": "minecraft:block/orange_poplar_leaves"
+    }
+}
