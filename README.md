@@ -2,7 +2,7 @@
 
 Version supportée :
 
-- 26.2
+- 26.3
 
 D'autres versions sont supportées disponible sur : https://buildmyworld.fr/resources
 
